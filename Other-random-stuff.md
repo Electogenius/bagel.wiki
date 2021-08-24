@@ -1,1 +1,1 @@
-1. Add this 6 byte snippet at the end of your code to get the byte count: `47361f01c509`
+1. Add this 6 byte snippet at the end of your code to get the byte count: `47361f01c509` (or in string form, `G6Å	` well yes it has 2 invisible characters and the last character is a tab so uhh)
