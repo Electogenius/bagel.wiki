@@ -8,7 +8,7 @@ Number
 
 So `e1000f` stores 000f, which is hexadecimal for 15.
 
-If argument > 7, “Store the number stored in the next [argument - 7] bytes”
+If argument > 7, “Store the number stored in the next [argument - 7] bytes but as a negative number”
 
 # Block d
 Store a string
