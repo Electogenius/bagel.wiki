@@ -10,4 +10,4 @@
   46 		;range from 0 (to 100)
   33 		;forEach, take function from argument tape
   ```
-1. Technically in bagel an empty program is a cat program since any input will be sent to the tape and implicitly displayed.
+3. Technically in bagel an empty program is a cat program since any input will be sent to the tape and implicitly displayed.
